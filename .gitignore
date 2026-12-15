@@ -7,6 +7,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.mp4
-
-stills/
-!krishna-beats/src/kling.mp4

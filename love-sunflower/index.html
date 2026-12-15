@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Love Sunflower · I love you in 117 languages</title>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <!-- window bar (Code Sakura) -->
+  <header id="bar">
+    <i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+    <span class="title"><b>Love_Sunflower</b> — <span class="h">HTML</span> · <span class="c">CSS</span> · <span class="j">JS</span></span>
+    <em>THE LANGUAGE OF LOVE · <b>PART 03</b></em>
+  </header>
+
+  <!-- TouchDesigner HUD (Love Heart) -->
+  <div class="corner c-tl"></div><div class="corner c-tr"></div><div class="corner c-bl"></div><div class="corner c-br"></div>
+  <div class="hud" id="tl"></div><div class="hud" id="tr"></div><div class="hud" id="bl"></div><div class="hud" id="br">@arpita_techai</div>
+
+  <!-- every language: hover or click to light up its words in the flower -->
+  <aside id="langs">
+    <div class="lh"><span>LANGUAGES <b id="nl">117</b></span><input id="find" type="search" placeholder="search…" autocomplete="off" spellcheck="false"></div>
+    <ul id="list"></ul>
+  </aside>
+
+  <div id="hint">drag to orbit · scroll to zoom in and read the words · pick a language to light it up</div>
+
+  <footer id="foot">
+    <div id="track"><div id="prog"></div><input id="scrub" type="range" min="0" max="20" step="0.01" value="0" aria-label="timeline"></div>
+    <nav id="tabs"></nav>
+    <div class="ctl">
+      <button id="play" title="Space">pause</button>
+      <button id="replay" title="R">replay</button>
+      <button id="cam" title="C">auto camera</button>
+      <button id="lbtn" title="L">languages</button>
+      <span id="clock">00:00</span>
+    </div>
+  </footer>
+
+  <div id="loading">shaping 117 languages…</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

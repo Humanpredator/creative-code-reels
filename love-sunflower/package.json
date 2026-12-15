@@ -1,0 +1,46 @@
+{
+  "name": "love-sunflower",
+  "version": "0.1.0",
+  "description": "An interactive 3D sunflower drawn only with \"I love you\" in 117 languages (three.js + GLSL)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm install && vite --open",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "@fontsource/noto-naskh-arabic": "^5.0.0",
+    "@fontsource/noto-serif": "^5.0.0",
+    "@fontsource/noto-serif-armenian": "^5.0.0",
+    "@fontsource/noto-serif-bengali": "^5.0.0",
+    "@fontsource/noto-serif-devanagari": "^5.0.0",
+    "@fontsource/noto-serif-ethiopic": "^5.0.0",
+    "@fontsource/noto-serif-georgian": "^5.0.0",
+    "@fontsource/noto-serif-gujarati": "^5.0.0",
+    "@fontsource/noto-serif-gurmukhi": "^5.0.0",
+    "@fontsource/noto-serif-hebrew": "^5.0.0",
+    "@fontsource/noto-serif-jp": "^5.0.0",
+    "@fontsource/noto-serif-kannada": "^5.0.0",
+    "@fontsource/noto-serif-khmer": "^5.0.0",
+    "@fontsource/noto-serif-kr": "^5.0.0",
+    "@fontsource/noto-serif-lao": "^5.0.0",
+    "@fontsource/noto-serif-malayalam": "^5.0.0",
+    "@fontsource/noto-serif-myanmar": "^5.0.0",
+    "@fontsource/noto-serif-oriya": "^5.0.0",
+    "@fontsource/noto-serif-sc": "^5.0.0",
+    "@fontsource/noto-serif-sinhala": "^5.0.0",
+    "@fontsource/noto-serif-tamil": "^5.0.0",
+    "@fontsource/noto-serif-tc": "^5.0.0",
+    "@fontsource/noto-serif-telugu": "^5.0.0",
+    "@fontsource/noto-serif-thai": "^5.0.0",
+    "@fontsource/space-grotesk": "^5.0.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

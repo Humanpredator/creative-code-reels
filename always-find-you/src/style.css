@@ -1,0 +1,22 @@
+/* Film, not an app: letterbox bars and a title card. Nothing else. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+#gl { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+
+.bar { position: fixed; left: 0; right: 0; height: var(--bar, 0px); background: #000; z-index: 2; pointer-events: none; }
+#top { top: 0; } #bottom { bottom: 0; display: flex; align-items: center; justify-content: center; }
+
+
+#title { position: fixed; left: 0; right: 0; top: 12%; text-align: center; z-index: 2; pointer-events: none;
+  opacity: 0; transition: opacity 2.2s ease; }
+#title.on { opacity: 1; }
+#name { font: 400 clamp(64px, 11vw, 150px)/1 'Great Vibes', cursive; color: #ffd27a;
+  text-shadow: 0 0 22px rgba(255, 170, 60, .55), 0 0 60px rgba(255, 140, 40, .35); transform: translateY(-34%); }
+#sub { margin-top: -6px; font: 600 clamp(11px, 1vw, 13px) 'Cormorant Garamond', Georgia, serif; letter-spacing: 6px; text-transform: uppercase; color: rgba(233, 227, 216, .7); }
+
+#hint { position: fixed; left: 0; right: 0; bottom: calc(var(--bar, 0px) + 14px); text-align: center; z-index: 2; pointer-events: none;
+  font: italic 400 14px 'Cormorant Garamond', Georgia, serif; letter-spacing: 1px; color: rgba(233, 227, 216, .45); opacity: 0; transition: opacity 1.5s; }
+#hint.on { opacity: 1; }
+
+#veil { position: fixed; inset: 0; background: #000; z-index: 3; transition: opacity 1.2s; }
+#veil.gone { opacity: 0; pointer-events: none; }
